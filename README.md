@@ -1,3 +1,104 @@
+# Realtime Chat Application
+
+A full-stack realtime chat application built using Next.js, Node.js, Express, MongoDB, Socket.IO, RabbitMQ, Docker, and AWS EC2 deployment.
+
+---
+
+## Features
+
+- User Authentication (Signup/Login)
+- Realtime Messaging using Socket.IO
+- Online/Offline User Status
+- Typing Indicator
+- Chat Sidebar
+- JWT Authentication
+- MongoDB Database Integration
+- Cloudinary Image Upload
+- RabbitMQ Integration
+- PM2 Process Management
+- Docker Container Setup
+- AWS EC2 Deployment
+- Responsive UI Design
+- Dark Modern Chat Interface
+
+---
+
+## Tech Stack
+
+### Frontend
+- Next.js
+- TypeScript
+- Tailwind CSS
+- React Context API
+- Axios
+- Socket.IO Client
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- Socket.IO
+- RabbitMQ
+- Docker
+
+### Deployment
+- AWS EC2
+- PM2
+- Ubuntu Server
+
+---
+
+## Project Architecture
+
+Frontend and backend are separated into microservices:
+
+- User Service
+- Chat Service
+- Mail Service
+
+Socket.IO is used for realtime communication between users.
+
+RabbitMQ is used for message queue handling.
+
+---
+
+## Realtime Features
+
+### Online Users
+Displays currently active users in realtime.
+
+### Typing Indicator
+Shows when another user is typing.
+
+### Live Messaging
+Messages update instantly without page refresh.
+
+---
+
+## Deployment
+
+The application is deployed on AWS EC2 using:
+
+- PM2 for process management
+- Docker for RabbitMQ container
+- Ubuntu server configuration
+- Environment variable management
+
+---
+<img width="1917" height="959" alt="Screenshot 2026-05-18 132116" src="https://github.com/user-attachments/assets/abfedef0-0c24-4c96-bc67-a28649ac4897" />
+<img width="1912" height="974" alt="Screenshot 2026-05-18 131920" src="https://github.com/user-attachments/assets/74a32ea1-d5ff-463d-9105-6d4ef9476893" />
+<img width="1914" height="905" alt="Screenshot 2026-05-18 131844" src="https://github.com/user-attachments/assets/917426e1-7196-4a65-8a8a-39c8b2c243c8" />
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone YOUR_GITHUB_LINK
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
